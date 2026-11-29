@@ -7993,5 +7993,102 @@
       "lastChangeAt": "2026-11-28T08:32:07.301Z",
       "lastChangeScreenshot": "screenshots/@saaaaa_180/profile/2026-11-28_08-32-07_change.png"
     }
+  },
+  {
+    "id": "evt_1795939402484_zdaqs",
+    "timestamp": "2026-11-29T08:03:21.846Z",
+    "username": "yukohanz",
+    "eventType": "PROFILE_CHANGED",
+    "summary": "1 perubahan terdeteksi (Total Suka (Likes))",
+    "changes": [
+      {
+        "field": "heartCount",
+        "label": "Total Suka (Likes)",
+        "oldValue": 1838,
+        "newValue": 1834,
+        "diff": -4,
+        "isSignificant": false
+      }
+    ],
+    "screenshot": "screenshots/@yukohanz/profile/2026-11-29_08-03-21_change.png",
+    "snapshot": {
+      "userId": "7086484683966153755",
+      "secUid": "MS4wLjABAAAA8hojck-F9cvk28bu7V4DH4vVhNJwsRKvjRrEbgroyTafYc1zzyuZsLyTDS8zfgFv",
+      "username": "yukohanz",
+      "nickname": "HANZZZ",
+      "bio": "@americano\nMERINTIS DARI OJOL DAN TRADING",
+      "bioLink": "",
+      "avatarUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/81e60a1c2bf3e31527d8bf49fb770bf0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=d89052b9&x-expires=1796112000&x-signature=ICHVWXsEBW7%2B%2Bgpl2w%2FSuDi1REo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "isVerified": false,
+      "isPrivate": false,
+      "stats": {
+        "followerCount": 1262,
+        "followingCount": 4,
+        "heartCount": 1834,
+        "videoCount": 14,
+        "diggCount": 8333,
+        "friendCount": 4
+      },
+      "uniqueIdModifyTime": 0,
+      "nickNameModifyTime": 1786936630,
+      "userStoryStatus": 0,
+      "playlists": [
+        "OPINI DAN SARAN0 postingan",
+        "METODE BANG RANS0 postingan",
+        "PORTOFOLIO BANG RANS0 postingan"
+      ],
+      "activeStories": [],
+      "lastCheckedAt": "2026-11-29T08:03:21.846Z",
+      "lastChangeAt": "2026-11-29T08:03:21.846Z",
+      "lastChangeScreenshot": "screenshots/@yukohanz/profile/2026-11-29_08-03-21_change.png"
+    }
+  },
+  {
+    "id": "evt_1795939421063_ficxs",
+    "timestamp": "2026-11-29T08:03:40.427Z",
+    "username": "saaaaa_180",
+    "eventType": "PROFILE_CHANGED",
+    "summary": "1 perubahan terdeteksi (Jumlah Video / Post (Postingan Dihapus (-1)))",
+    "changes": [
+      {
+        "field": "videoCount",
+        "label": "Jumlah Video / Post (Postingan Dihapus (-1))",
+        "oldValue": 12,
+        "newValue": 11,
+        "diff": -1,
+        "isSignificant": true
+      }
+    ],
+    "screenshot": "screenshots/@saaaaa_180/profile/2026-11-29_08-03-40_change.png",
+    "snapshot": {
+      "userId": "7267522133126169605",
+      "secUid": "MS4wLjABAAAAAVHSh24Exf93ReraD60M-soSZ-QsDPuq1hAm9u4qXWxUab69ylZRfnLqb-rmvLeF",
+      "username": "saaaaa_180",
+      "nickname": "lily",
+      "bio": "",
+      "bioLink": "",
+      "avatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/879a86a4b9f32bab521b03bfeff96b36~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=0df68bb2&x-expires=1796112000&x-signature=krutXHychHBo7OrGp6ptBHdMB7I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "isVerified": false,
+      "isPrivate": false,
+      "stats": {
+        "followerCount": 516,
+        "followingCount": 37,
+        "heartCount": 6506,
+        "videoCount": 11,
+        "diggCount": 0,
+        "friendCount": 35
+      },
+      "uniqueIdModifyTime": 0,
+      "nickNameModifyTime": 1789675824,
+      "userStoryStatus": 0,
+      "playlists": [
+        "METODE BANG RANS0 postingan",
+        "PORTOFOLIO BANG RANS0 postingan"
+      ],
+      "activeStories": [],
+      "lastCheckedAt": "2026-11-29T08:03:40.427Z",
+      "lastChangeAt": "2026-11-29T08:03:40.427Z",
+      "lastChangeScreenshot": "screenshots/@saaaaa_180/profile/2026-11-29_08-03-40_change.png"
+    }
   }
 ]
