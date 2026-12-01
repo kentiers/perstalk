@@ -1,21 +1,31 @@
 # Log Riwayat Perubahan
 
-Terakhir diperiksa: **30/11/26, 09.11**
+Terakhir diperiksa: **01/12/26, 16.47**
 
 ## Ringkasan Akun (6 Target)
 
 | Akun | Nama | Bio | Video | Pengikut | Mengikuti | Suka | Story | Tanggal Dicek |
 |---|---|---|---|---|---|---|---|---|
-| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 68 | 0 | 0 | 30/11/2026 |
-| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 14 | 1262 | 4 | 1838 | 0 | 30/11/2026 |
-| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 77 | 3 | 2229 | 0 | 30/11/2026 |
-| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 30/11/2026 |
-| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 30/11/2026 |
-| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 11 | 516 | 37 | 6506 | 0 | 30/11/2026 |
+| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 68 | 0 | 0 | 1/12/2026 |
+| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 14 | 1263 | 5 | 1834 | 0 | 1/12/2026 |
+| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 77 | 3 | 2229 | 0 | 1/12/2026 |
+| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 1/12/2026 |
+| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 1/12/2026 |
+| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 11 | 516 | 37 | 6506 | 0 | 1/12/2026 |
 
 ---
 
 ## Riwayat Kejadian
+
+### 01/12/26, 16.46 - @yukohanz (PROFILE_CHANGED)
+
+- Jumlah Pengikut (Followers): "1262" &rarr; "1263" (+1)
+- Jumlah Mengikuti (Following): "4" &rarr; "5" (+1)
+- Total Suka (Likes): "1838" &rarr; "1834" (-4)
+
+Berkas: [`screenshots/@yukohanz/profile/2026-12-01_16-46-58_change.png`](screenshots/@yukohanz/profile/2026-12-01_16-46-58_change.png)
+
+---
 
 ### 30/11/26, 09.11 - @yukohanz (PROFILE_CHANGED)
 

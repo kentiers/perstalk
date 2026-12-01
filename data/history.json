@@ -8139,5 +8139,70 @@
       "lastChangeAt": "2026-11-30T09:11:32.099Z",
       "lastChangeScreenshot": "screenshots/@yukohanz/profile/2026-11-30_09-11-32_change.png"
     }
+  },
+  {
+    "id": "evt_1796143619022_ohhpc",
+    "timestamp": "2026-12-01T16:46:58.361Z",
+    "username": "yukohanz",
+    "eventType": "PROFILE_CHANGED",
+    "summary": "3 perubahan terdeteksi (Jumlah Pengikut (Followers), Jumlah Mengikuti (Following), Total Suka (Likes))",
+    "changes": [
+      {
+        "field": "followerCount",
+        "label": "Jumlah Pengikut (Followers)",
+        "oldValue": 1262,
+        "newValue": 1263,
+        "diff": 1,
+        "isSignificant": false
+      },
+      {
+        "field": "followingCount",
+        "label": "Jumlah Mengikuti (Following)",
+        "oldValue": 4,
+        "newValue": 5,
+        "diff": 1,
+        "isSignificant": false
+      },
+      {
+        "field": "heartCount",
+        "label": "Total Suka (Likes)",
+        "oldValue": 1838,
+        "newValue": 1834,
+        "diff": -4,
+        "isSignificant": false
+      }
+    ],
+    "screenshot": "screenshots/@yukohanz/profile/2026-12-01_16-46-58_change.png",
+    "snapshot": {
+      "userId": "7086484683966153755",
+      "secUid": "MS4wLjABAAAA8hojck-F9cvk28bu7V4DH4vVhNJwsRKvjRrEbgroyTafYc1zzyuZsLyTDS8zfgFv",
+      "username": "yukohanz",
+      "nickname": "HANZZZ",
+      "bio": "@americano\nMERINTIS DARI OJOL DAN TRADING",
+      "bioLink": "",
+      "avatarUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/81e60a1c2bf3e31527d8bf49fb770bf0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=dd73a791&x-expires=1796313600&x-signature=t2J52IuKKTa6VbUQG2dBrqXW0DI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "isVerified": false,
+      "isPrivate": false,
+      "stats": {
+        "followerCount": 1263,
+        "followingCount": 5,
+        "heartCount": 1834,
+        "videoCount": 14,
+        "diggCount": 8360,
+        "friendCount": 5
+      },
+      "uniqueIdModifyTime": 0,
+      "nickNameModifyTime": 1786936630,
+      "userStoryStatus": 0,
+      "playlists": [
+        "OPINI DAN SARAN0 postingan",
+        "METODE BANG RANS0 postingan",
+        "PORTOFOLIO BANG RANS0 postingan"
+      ],
+      "activeStories": [],
+      "lastCheckedAt": "2026-12-01T16:46:58.361Z",
+      "lastChangeAt": "2026-12-01T16:46:58.361Z",
+      "lastChangeScreenshot": "screenshots/@yukohanz/profile/2026-12-01_16-46-58_change.png"
+    }
   }
 ]
