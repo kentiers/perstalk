@@ -1,21 +1,29 @@
 # Log Riwayat Perubahan
 
-Terakhir diperiksa: **02/12/26, 22.11**
+Terakhir diperiksa: **04/12/26, 01.34**
 
 ## Ringkasan Akun (6 Target)
 
 | Akun | Nama | Bio | Video | Pengikut | Mengikuti | Suka | Story | Tanggal Dicek |
 |---|---|---|---|---|---|---|---|---|
-| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 68 | 0 | 0 | 2/12/2026 |
-| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 15 | 1263 | 4 | 1837 | 0 | 2/12/2026 |
-| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 77 | 3 | 2229 | 0 | 2/12/2026 |
-| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 2/12/2026 |
-| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 2/12/2026 |
-| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 11 | 516 | 37 | 6506 | 0 | 2/12/2026 |
+| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 68 | 0 | 0 | 4/12/2026 |
+| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 15 | 1263 | 4 | 1847 | 0 | 4/12/2026 |
+| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 77 | 3 | 2229 | 0 | 4/12/2026 |
+| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 4/12/2026 |
+| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 4/12/2026 |
+| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 11 | 516 | 37 | 6506 | 0 | 4/12/2026 |
 
 ---
 
 ## Riwayat Kejadian
+
+### 04/12/26, 01.34 - @yukohanz (PROFILE_CHANGED)
+
+- Total Suka (Likes): "1837" &rarr; "1847" (+10)
+
+Berkas: [`screenshots/@yukohanz/profile/2026-12-04_01-34-03_change.png`](screenshots/@yukohanz/profile/2026-12-04_01-34-03_change.png)
+
+---
 
 ### 02/12/26, 22.11 - @yukohanz (PROFILE_CHANGED)
 
