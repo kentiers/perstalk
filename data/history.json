@@ -8375,5 +8375,79 @@
       "lastChangeAt": "2026-12-05T08:35:10.044Z",
       "lastChangeScreenshot": "screenshots/@yukohanz/profile/2026-12-05_08-35-10_change.png"
     }
+  },
+  {
+    "id": "evt_1796545251154_6m44b",
+    "timestamp": "2026-12-06T08:20:50.513Z",
+    "username": "yukohanz",
+    "eventType": "PROFILE_CHANGED",
+    "summary": "2 perubahan terdeteksi (Jumlah Pengikut (Followers), Total Suka (Likes))",
+    "changes": [
+      {
+        "field": "followerCount",
+        "label": "Jumlah Pengikut (Followers)",
+        "oldValue": 1262,
+        "newValue": 1263,
+        "diff": 1,
+        "isSignificant": false
+      },
+      {
+        "field": "heartCount",
+        "label": "Total Suka (Likes)",
+        "oldValue": 1843,
+        "newValue": 1847,
+        "diff": 4,
+        "isSignificant": false
+      }
+    ],
+    "screenshot": "screenshots/@yukohanz/profile/2026-12-06_08-20-50_change.png",
+    "snapshot": {
+      "userId": "7086484683966153755",
+      "secUid": "MS4wLjABAAAA8hojck-F9cvk28bu7V4DH4vVhNJwsRKvjRrEbgroyTafYc1zzyuZsLyTDS8zfgFv",
+      "username": "yukohanz",
+      "nickname": "HANZZZ",
+      "bio": "@americano\nMERINTIS DARI OJOL DAN TRADING",
+      "bioLink": "",
+      "avatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/81e60a1c2bf3e31527d8bf49fb770bf0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=a97773c1&x-expires=1796716800&x-signature=cZTjg6MOJBsqQ%2BEJjQOIZcZNdVw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "isVerified": false,
+      "isPrivate": false,
+      "stats": {
+        "followerCount": 1263,
+        "followingCount": 4,
+        "heartCount": 1847,
+        "videoCount": 15,
+        "diggCount": 8384,
+        "friendCount": 4
+      },
+      "uniqueIdModifyTime": 0,
+      "nickNameModifyTime": 1786936630,
+      "userStoryStatus": 0,
+      "playlists": [
+        "OPINI DAN SARAN0 postingan",
+        "METODE BANG RANS0 postingan",
+        "PORTOFOLIO BANG RANS0 postingan"
+      ],
+      "activeStories": [],
+      "lastCheckedAt": "2026-12-06T08:20:50.513Z",
+      "lastChangeAt": "2026-12-06T08:20:50.513Z",
+      "lastChangeScreenshot": "screenshots/@yukohanz/profile/2026-12-06_08-20-50_change.png"
+    }
+  },
+  {
+    "id": "evt_story_7715869445347953941_1796545277460",
+    "timestamp": "2026-12-06T08:21:17.460Z",
+    "username": "saaaaa_180",
+    "eventType": "NEW_STORY",
+    "summary": "Story baru diunggah oleh @saaaaa_180",
+    "story": {
+      "id": "7715869445347953941",
+      "desc": "",
+      "createTime": 1796490854,
+      "mediaType": "video",
+      "url": "https://www.tiktok.com/@saaaaa_180/video/7715869445347953941",
+      "screenshot": "screenshots/@saaaaa_180/stories/2026-12-06_story_7715869445347953941.png",
+      "mediaFile": "screenshots/@saaaaa_180/stories/2026-12-06_story_7715869445347953941_media.mp4"
+    },
+    "screenshot": "screenshots/@saaaaa_180/stories/2026-12-06_story_7715869445347953941.png"
   }
 ]
