@@ -8449,5 +8449,62 @@
       "mediaFile": "screenshots/@saaaaa_180/stories/2026-12-06_story_7715869445347953941_media.mp4"
     },
     "screenshot": "screenshots/@saaaaa_180/stories/2026-12-06_story_7715869445347953941.png"
+  },
+  {
+    "id": "evt_1796634590338_sbewj",
+    "timestamp": "2026-12-07T09:09:49.681Z",
+    "username": "yukohanz",
+    "eventType": "PROFILE_CHANGED",
+    "summary": "2 perubahan terdeteksi (Jumlah Pengikut (Followers), Total Suka (Likes))",
+    "changes": [
+      {
+        "field": "followerCount",
+        "label": "Jumlah Pengikut (Followers)",
+        "oldValue": 1263,
+        "newValue": 1262,
+        "diff": -1,
+        "isSignificant": false
+      },
+      {
+        "field": "heartCount",
+        "label": "Total Suka (Likes)",
+        "oldValue": 1847,
+        "newValue": 1843,
+        "diff": -4,
+        "isSignificant": false
+      }
+    ],
+    "screenshot": "screenshots/@yukohanz/profile/2026-12-07_09-09-49_change.png",
+    "snapshot": {
+      "userId": "7086484683966153755",
+      "secUid": "MS4wLjABAAAA8hojck-F9cvk28bu7V4DH4vVhNJwsRKvjRrEbgroyTafYc1zzyuZsLyTDS8zfgFv",
+      "username": "yukohanz",
+      "nickname": "HANZZZ",
+      "bio": "@americano\nMERINTIS DARI OJOL DAN TRADING",
+      "bioLink": "",
+      "avatarUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/81e60a1c2bf3e31527d8bf49fb770bf0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=23c23a55&x-expires=1796806800&x-signature=7CfBnOpeLCSfMbpw8aszRQ1DKpo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "isVerified": false,
+      "isPrivate": false,
+      "stats": {
+        "followerCount": 1262,
+        "followingCount": 4,
+        "heartCount": 1843,
+        "videoCount": 15,
+        "diggCount": 8394,
+        "friendCount": 4
+      },
+      "uniqueIdModifyTime": 0,
+      "nickNameModifyTime": 1786936630,
+      "userStoryStatus": 0,
+      "playlists": [
+        "OPINI DAN SARAN0 postingan",
+        "METODE BANG RANS0 postingan",
+        "PORTOFOLIO BANG RANS0 postingan"
+      ],
+      "activeStories": [],
+      "lastCheckedAt": "2026-12-07T09:09:49.681Z",
+      "lastChangeAt": "2026-12-07T09:09:49.681Z",
+      "lastChangeScreenshot": "screenshots/@yukohanz/profile/2026-12-07_09-09-49_change.png"
+    }
   }
 ]
