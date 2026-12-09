@@ -1,21 +1,39 @@
 # Log Riwayat Perubahan
 
-Terakhir diperiksa: **08/12/26, 11.26**
+Terakhir diperiksa: **09/12/26, 12.07**
 
 ## Ringkasan Akun (6 Target)
 
 | Akun | Nama | Bio | Video | Pengikut | Mengikuti | Suka | Story | Tanggal Dicek |
 |---|---|---|---|---|---|---|---|---|
-| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 68 | 0 | 0 | 8/12/2026 |
-| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 15 | 1262 | 4 | 1843 | 0 | 8/12/2026 |
-| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 77 | 3 | 2229 | 0 | 8/12/2026 |
-| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 8/12/2026 |
-| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 8/12/2026 |
-| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 11 | 527 | 37 | 6508 | 2 | 8/12/2026 |
+| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 68 | 0 | 0 | 9/12/2026 |
+| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 16 | 1262 | 4 | 1845 | 0 | 9/12/2026 |
+| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 77 | 3 | 2229 | 0 | 9/12/2026 |
+| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 9/12/2026 |
+| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 9/12/2026 |
+| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 11 | 528 | 37 | 6509 | 0 | 9/12/2026 |
 
 ---
 
 ## Riwayat Kejadian
+
+### 09/12/26, 12.07 - @saaaaa_180 (PROFILE_CHANGED)
+
+- Jumlah Pengikut (Followers): "527" &rarr; "528" (+1)
+- Total Suka (Likes): "6508" &rarr; "6509" (+1)
+
+Berkas: [`screenshots/@saaaaa_180/profile/2026-12-09_12-07-18_change.png`](screenshots/@saaaaa_180/profile/2026-12-09_12-07-18_change.png)
+
+---
+
+### 09/12/26, 12.06 - @yukohanz (PROFILE_CHANGED)
+
+- Jumlah Video / Post (Postingan Baru (+1)): "15" &rarr; "16" (+1)
+- Total Suka (Likes): "1843" &rarr; "1845" (+2)
+
+Berkas: [`screenshots/@yukohanz/profile/2026-12-09_12-06-59_change.png`](screenshots/@yukohanz/profile/2026-12-09_12-06-59_change.png)
+
+---
 
 ### 08/12/26, 11.26 - @saaaaa_180 (PROFILE_CHANGED)
 
