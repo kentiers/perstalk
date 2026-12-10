@@ -1,21 +1,45 @@
 # Log Riwayat Perubahan
 
-Terakhir diperiksa: **09/12/26, 12.07**
+Terakhir diperiksa: **10/12/26, 14.54**
 
 ## Ringkasan Akun (6 Target)
 
 | Akun | Nama | Bio | Video | Pengikut | Mengikuti | Suka | Story | Tanggal Dicek |
 |---|---|---|---|---|---|---|---|---|
-| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 68 | 0 | 0 | 9/12/2026 |
-| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 16 | 1262 | 4 | 1845 | 0 | 9/12/2026 |
-| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 77 | 3 | 2229 | 0 | 9/12/2026 |
-| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 9/12/2026 |
-| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 9/12/2026 |
-| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 11 | 528 | 37 | 6509 | 0 | 9/12/2026 |
+| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 67 | 0 | 0 | 10/12/2026 |
+| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 16 | 1262 | 4 | 1846 | 0 | 10/12/2026 |
+| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 77 | 3 | 2229 | 0 | 10/12/2026 |
+| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 10/12/2026 |
+| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 10/12/2026 |
+| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 11 | 530 | 37 | 6509 | 0 | 10/12/2026 |
 
 ---
 
 ## Riwayat Kejadian
+
+### 10/12/26, 14.54 - @saaaaa_180 (PROFILE_CHANGED)
+
+- Jumlah Pengikut (Followers): "528" &rarr; "530" (+2)
+
+Berkas: [`screenshots/@saaaaa_180/profile/2026-12-10_14-54-53_change.png`](screenshots/@saaaaa_180/profile/2026-12-10_14-54-53_change.png)
+
+---
+
+### 10/12/26, 14.54 - @yukohanz (PROFILE_CHANGED)
+
+- Total Suka (Likes): "1845" &rarr; "1846" (+1)
+
+Berkas: [`screenshots/@yukohanz/profile/2026-12-10_14-54-35_change.png`](screenshots/@yukohanz/profile/2026-12-10_14-54-35_change.png)
+
+---
+
+### 10/12/26, 14.54 - @cecil2507 (PROFILE_CHANGED)
+
+- Jumlah Mengikuti (Following): "68" &rarr; "67" (-1)
+
+Berkas: [`screenshots/@cecil2507/profile/2026-12-10_14-54-30_change.png`](screenshots/@cecil2507/profile/2026-12-10_14-54-30_change.png)
+
+---
 
 ### 09/12/26, 12.07 - @saaaaa_180 (PROFILE_CHANGED)
 
