@@ -1,21 +1,29 @@
 # Log Riwayat Perubahan
 
-Terakhir diperiksa: **21/12/26, 06.34**
+Terakhir diperiksa: **22/12/26, 07.08**
 
 ## Ringkasan Akun (6 Target)
 
 | Akun | Nama | Bio | Video | Pengikut | Mengikuti | Suka | Story | Tanggal Dicek |
 |---|---|---|---|---|---|---|---|---|
-| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 67 | 0 | 0 | 21/12/2026 |
-| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 18 | 1262 | 7 | 1870 | 0 | 21/12/2026 |
-| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 76 | 3 | 2229 | 0 | 21/12/2026 |
-| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 21/12/2026 |
-| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 21/12/2026 |
-| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 12 | 528 | 38 | 6517 | 0 | 21/12/2026 |
+| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 67 | 0 | 0 | 22/12/2026 |
+| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 18 | 1262 | 7 | 1874 | 0 | 22/12/2026 |
+| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 76 | 3 | 2229 | 0 | 22/12/2026 |
+| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 22/12/2026 |
+| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 22/12/2026 |
+| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 12 | 528 | 38 | 6517 | 0 | 22/12/2026 |
 
 ---
 
 ## Riwayat Kejadian
+
+### 22/12/26, 07.08 - @yukohanz (PROFILE_CHANGED)
+
+- Total Suka (Likes): "1870" &rarr; "1874" (+4)
+
+Berkas: [`screenshots/@yukohanz/profile/2026-12-22_07-08-31_change.png`](screenshots/@yukohanz/profile/2026-12-22_07-08-31_change.png)
+
+---
 
 ### 21/12/26, 06.34 - @saaaaa_180 (PROFILE_CHANGED)
 
