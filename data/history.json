@@ -10122,5 +10122,53 @@
       "lastChangeAt": "2026-12-22T07:08:31.326Z",
       "lastChangeScreenshot": "screenshots/@yukohanz/profile/2026-12-22_07-08-31_change.png"
     }
+  },
+  {
+    "id": "evt_1798008134556_dyi86",
+    "timestamp": "2026-12-23T06:42:13.919Z",
+    "username": "saaaaa_180",
+    "eventType": "PROFILE_CHANGED",
+    "summary": "1 perubahan terdeteksi (Total Suka (Likes))",
+    "changes": [
+      {
+        "field": "heartCount",
+        "label": "Total Suka (Likes)",
+        "oldValue": 6517,
+        "newValue": 6518,
+        "diff": 1,
+        "isSignificant": false
+      }
+    ],
+    "screenshot": "screenshots/@saaaaa_180/profile/2026-12-23_06-42-13_change.png",
+    "snapshot": {
+      "userId": "7267522133126169605",
+      "secUid": "MS4wLjABAAAAAVHSh24Exf93ReraD60M-soSZ-QsDPuq1hAm9u4qXWxUab69ylZRfnLqb-rmvLeF",
+      "username": "saaaaa_180",
+      "nickname": "lily",
+      "bio": "",
+      "bioLink": "",
+      "avatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a7f9abec3fb2c94c1f9a70852ad9dc7~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=168e0f82&x-expires=1798178400&x-signature=%2BAdbH8vVwVVUoyNYxRtxC6l9Z5M%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "isVerified": false,
+      "isPrivate": false,
+      "stats": {
+        "followerCount": 528,
+        "followingCount": 38,
+        "heartCount": 6518,
+        "videoCount": 12,
+        "diggCount": 0,
+        "friendCount": 35
+      },
+      "uniqueIdModifyTime": 0,
+      "nickNameModifyTime": 1789675824,
+      "userStoryStatus": 0,
+      "playlists": [
+        "METODE BANG RANS0 postingan",
+        "PORTOFOLIO BANG RANS0 postingan"
+      ],
+      "activeStories": [],
+      "lastCheckedAt": "2026-12-23T06:42:13.919Z",
+      "lastChangeAt": "2026-12-23T06:42:13.919Z",
+      "lastChangeScreenshot": "screenshots/@saaaaa_180/profile/2026-12-23_06-42-13_change.png"
+    }
   }
 ]
