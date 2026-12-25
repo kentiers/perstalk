@@ -10219,5 +10219,73 @@
       "lastChangeAt": "2026-12-24T06:52:30.151Z",
       "lastChangeScreenshot": "screenshots/@yukohanz/profile/2026-12-24_06-52-30_change.png"
     }
+  },
+  {
+    "id": "evt_story_7723130761557118260_1798182620968",
+    "timestamp": "2026-12-25T07:10:20.968Z",
+    "username": "yukohanz",
+    "eventType": "NEW_STORY",
+    "summary": "Story baru diunggah oleh @yukohanz",
+    "story": {
+      "id": "7723130761557118260",
+      "desc": "",
+      "createTime": 1798181517,
+      "mediaType": "video",
+      "url": "https://www.tiktok.com/@yukohanz/video/7723130761557118260",
+      "screenshot": "screenshots/@yukohanz/stories/2026-12-25_story_7723130761557118260.png",
+      "mediaFile": "screenshots/@yukohanz/stories/2026-12-25_story_7723130761557118260_media.mp4"
+    },
+    "screenshot": "screenshots/@yukohanz/stories/2026-12-25_story_7723130761557118260.png"
+  },
+  {
+    "id": "evt_story_7722820858401606964_1798182642866",
+    "timestamp": "2026-12-25T07:10:42.866Z",
+    "username": "saaaaa_180",
+    "eventType": "NEW_STORY",
+    "summary": "Story baru diunggah oleh @saaaaa_180",
+    "story": {
+      "id": "7722820858401606964",
+      "desc": "",
+      "createTime": 1798109360,
+      "mediaType": "video",
+      "url": "https://www.tiktok.com/@saaaaa_180/video/7722820858401606964",
+      "screenshot": "screenshots/@saaaaa_180/stories/2026-12-25_story_7722820858401606964.png",
+      "mediaFile": "screenshots/@saaaaa_180/stories/2026-12-25_story_7722820858401606964_media.mp4"
+    },
+    "screenshot": "screenshots/@saaaaa_180/stories/2026-12-25_story_7722820858401606964.png"
+  },
+  {
+    "id": "evt_story_7722821578119056660_1798182647471",
+    "timestamp": "2026-12-25T07:10:47.471Z",
+    "username": "saaaaa_180",
+    "eventType": "NEW_STORY",
+    "summary": "Story baru diunggah oleh @saaaaa_180",
+    "story": {
+      "id": "7722821578119056660",
+      "desc": "",
+      "createTime": 1798109528,
+      "mediaType": "video",
+      "url": "https://www.tiktok.com/@saaaaa_180/video/7722821578119056660",
+      "screenshot": "screenshots/@saaaaa_180/stories/2026-12-25_story_7722821578119056660.png",
+      "mediaFile": "screenshots/@saaaaa_180/stories/2026-12-25_story_7722821578119056660_media.mp4"
+    },
+    "screenshot": "screenshots/@saaaaa_180/stories/2026-12-25_story_7722821578119056660.png"
+  },
+  {
+    "id": "evt_story_7722822160053439765_1798182652255",
+    "timestamp": "2026-12-25T07:10:52.255Z",
+    "username": "saaaaa_180",
+    "eventType": "NEW_STORY",
+    "summary": "Story baru diunggah oleh @saaaaa_180",
+    "story": {
+      "id": "7722822160053439765",
+      "desc": "",
+      "createTime": 1798109660,
+      "mediaType": "video",
+      "url": "https://www.tiktok.com/@saaaaa_180/video/7722822160053439765",
+      "screenshot": "screenshots/@saaaaa_180/stories/2026-12-25_story_7722822160053439765.png",
+      "mediaFile": "screenshots/@saaaaa_180/stories/2026-12-25_story_7722822160053439765_media.mp4"
+    },
+    "screenshot": "screenshots/@saaaaa_180/stories/2026-12-25_story_7722822160053439765.png"
   }
 ]
