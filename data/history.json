@@ -10534,5 +10534,22 @@
       "lastChangeAt": "2026-12-26T06:51:05.231Z",
       "lastChangeScreenshot": "screenshots/@saaaaa_180/profile/2026-12-26_06-51-05_change.png"
     }
+  },
+  {
+    "id": "evt_story_7723800230419795206_1798353777000",
+    "timestamp": "2026-12-27T06:42:57.000Z",
+    "username": "saaaaa_180",
+    "eventType": "NEW_STORY",
+    "summary": "Story baru diunggah oleh @saaaaa_180",
+    "story": {
+      "id": "7723800230419795206",
+      "desc": "",
+      "createTime": 1798337392,
+      "mediaType": "video",
+      "url": "https://www.tiktok.com/@saaaaa_180/video/7723800230419795206",
+      "screenshot": "screenshots/@saaaaa_180/stories/2026-12-27_story_7723800230419795206.png",
+      "mediaFile": "screenshots/@saaaaa_180/stories/2026-12-27_story_7723800230419795206_media.mp4"
+    },
+    "screenshot": "screenshots/@saaaaa_180/stories/2026-12-27_story_7723800230419795206.png"
   }
 ]
