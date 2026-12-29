@@ -1,21 +1,45 @@
 # Log Riwayat Perubahan
 
-Terakhir diperiksa: **28/12/26, 07.33**
+Terakhir diperiksa: **29/12/26, 07.48**
 
 ## Ringkasan Akun (6 Target)
 
 | Akun | Nama | Bio | Video | Pengikut | Mengikuti | Suka | Story | Tanggal Dicek |
 |---|---|---|---|---|---|---|---|---|
-| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 67 | 0 | 0 | 28/12/2026 |
-| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 18 | 1264 | 4 | 1874 | 0 | 28/12/2026 |
-| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 76 | 3 | 2229 | 0 | 28/12/2026 |
-| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 28/12/2026 |
-| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 28/12/2026 |
-| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 14 | 528 | 36 | 6536 | 0 | 28/12/2026 |
+| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 67 | 0 | 0 | 29/12/2026 |
+| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 18 | 1263 | 4 | 1874 | 0 | 29/12/2026 |
+| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 76 | 3 | 2229 | 0 | 29/12/2026 |
+| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | yuko | "-" | 0 | 0 | 0 | 0 | 0 | 29/12/2026 |
+| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 29/12/2026 |
+| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 14 | 528 | 36 | 6541 | 1 | 29/12/2026 |
 
 ---
 
 ## Riwayat Kejadian
+
+### 29/12/26, 07.48 - @saaaaa_180 (PROFILE_CHANGED)
+
+- Total Suka (Likes): "6536" &rarr; "6541" (+5)
+
+Berkas: [`screenshots/@saaaaa_180/profile/2026-12-29_07-48-13_change.png`](screenshots/@saaaaa_180/profile/2026-12-29_07-48-13_change.png)
+
+---
+
+### 29/12/26, 07.48 - @saaaaa_180 (NEW_STORY)
+
+- Story: "Tanpa teks" ([Buka link](https://www.tiktok.com/@saaaaa_180/video/7724537940168297749))
+
+Berkas: [`screenshots/@saaaaa_180/stories/2026-12-29_story_7724537940168297749.png`](screenshots/@saaaaa_180/stories/2026-12-29_story_7724537940168297749.png)
+
+---
+
+### 29/12/26, 07.47 - @yukohanz (PROFILE_CHANGED)
+
+- Jumlah Pengikut (Followers): "1264" &rarr; "1263" (-1)
+
+Berkas: [`screenshots/@yukohanz/profile/2026-12-29_07-47-54_change.png`](screenshots/@yukohanz/profile/2026-12-29_07-47-54_change.png)
+
+---
 
 ### 28/12/26, 07.33 - @saaaaa_180 (PROFILE_CHANGED)
 
