@@ -1,21 +1,65 @@
 # Log Riwayat Perubahan
 
-Terakhir diperiksa: **30/12/26, 07.28**
+Terakhir diperiksa: **31/12/26, 07.31**
 
 ## Ringkasan Akun (6 Target)
 
 | Akun | Nama | Bio | Video | Pengikut | Mengikuti | Suka | Story | Tanggal Dicek |
 |---|---|---|---|---|---|---|---|---|
-| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 67 | 0 | 0 | 30/12/2026 |
-| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | HANZZZ | "@americano MERINTIS DARI OJOL DA" | 18 | 1263 | 5 | 1876 | 0 | 30/12/2026 |
-| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 76 | 4 | 2229 | 0 | 30/12/2026 |
-| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | - | "-" | 0 | 0 | 0 | 0 | 0 | 30/12/2026 |
-| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 30/12/2026 |
-| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 14 | 527 | 37 | 6541 | 0 | 30/12/2026 |
+| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 0 | 0 | 0 | 0 | 31/12/2026 |
+| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | TRADERxOJOL | "@americano MERINTIS DARI OJOL DA" | 21 | 1263 | 5 | 1876 | 0 | 31/12/2026 |
+| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 76 | 4 | 2229 | 0 | 31/12/2026 |
+| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | - | "-" | 0 | 0 | 0 | 0 | 0 | 31/12/2026 |
+| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 31/12/2026 |
+| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 14 | 526 | 36 | 6542 | 2 | 31/12/2026 |
 
 ---
 
 ## Riwayat Kejadian
+
+### 31/12/26, 07.31 - @saaaaa_180 (PROFILE_CHANGED)
+
+- Jumlah Pengikut (Followers): "527" &rarr; "526" (-1)
+- Jumlah Mengikuti (Following): "37" &rarr; "36" (-1)
+- Total Suka (Likes): "6541" &rarr; "6542" (+1)
+
+Berkas: [`screenshots/@saaaaa_180/profile/2026-12-31_07-31-14_change.png`](screenshots/@saaaaa_180/profile/2026-12-31_07-31-14_change.png)
+
+---
+
+### 31/12/26, 07.31 - @saaaaa_180 (NEW_STORY)
+
+- Story: "Tanpa teks" ([Buka link](https://www.tiktok.com/@saaaaa_180/photo/7725333130529344774))
+
+Berkas: [`screenshots/@saaaaa_180/stories/2026-12-31_story_7725333130529344774.png`](screenshots/@saaaaa_180/stories/2026-12-31_story_7725333130529344774.png)
+
+---
+
+### 31/12/26, 07.31 - @saaaaa_180 (NEW_STORY)
+
+- Story: "Tanpa teks" ([Buka link](https://www.tiktok.com/@saaaaa_180/photo/7725103698271030549))
+
+Berkas: [`screenshots/@saaaaa_180/stories/2026-12-31_story_7725103698271030549.png`](screenshots/@saaaaa_180/stories/2026-12-31_story_7725103698271030549.png)
+
+---
+
+### 31/12/26, 07.30 - @yukohanz (PROFILE_CHANGED)
+
+- Nama Tampilan (Nickname): "HANZZZ" &rarr; "TRADERxOJOL"
+- Jumlah Video / Post (Postingan Baru (+3)): "18" &rarr; "21" (+3)
+
+Berkas: [`screenshots/@yukohanz/profile/2026-12-31_07-30-56_change.png`](screenshots/@yukohanz/profile/2026-12-31_07-30-56_change.png)
+
+---
+
+### 31/12/26, 07.30 - @cecil2507 (PROFILE_CHANGED)
+
+- Jumlah Pengikut (Followers): "11" &rarr; "0" (-11)
+- Jumlah Mengikuti (Following): "67" &rarr; "0" (-67)
+
+Berkas: [`screenshots/@cecil2507/profile/2026-12-31_07-30-50_change.png`](screenshots/@cecil2507/profile/2026-12-31_07-30-50_change.png)
+
+---
 
 ### 30/12/26, 07.28 - @saaaaa_180 (PROFILE_CHANGED)
 
