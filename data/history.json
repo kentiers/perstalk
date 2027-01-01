@@ -11752,5 +11752,287 @@
       "lastChangeAt": "2026-12-31T07:31:14.953Z",
       "lastChangeScreenshot": "screenshots/@saaaaa_180/profile/2026-12-31_07-31-14_change.png"
     }
+  },
+  {
+    "id": "evt_1798789488981_qbsor",
+    "timestamp": "2027-01-01T07:44:48.322Z",
+    "username": "cecil2507",
+    "eventType": "PROFILE_CHANGED",
+    "summary": "2 perubahan terdeteksi (Jumlah Pengikut (Followers), Jumlah Mengikuti (Following))",
+    "changes": [
+      {
+        "field": "followerCount",
+        "label": "Jumlah Pengikut (Followers)",
+        "oldValue": 0,
+        "newValue": 11,
+        "diff": 11,
+        "isSignificant": false
+      },
+      {
+        "field": "followingCount",
+        "label": "Jumlah Mengikuti (Following)",
+        "oldValue": 0,
+        "newValue": 67,
+        "diff": 67,
+        "isSignificant": false
+      }
+    ],
+    "screenshot": "screenshots/@cecil2507/profile/2027-01-01_07-44-48_change.png",
+    "snapshot": {
+      "userId": "7686209623263429653",
+      "secUid": "MS4wLjABAAAA9CJz5qbn2y_YuUg3v8G5ev5Nz6QKbMIDm1V-YfytzvGd00ubZgq2cbgsjGjT4ykr",
+      "username": "cecil2507",
+      "nickname": "caca",
+      "bio": "",
+      "bioLink": "",
+      "avatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/3e57c21314671f8025509afd2211bbc7~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=d7c64950&x-expires=1798959600&x-signature=dMFPKhfzQfy9UwuDGXRPLojOlYc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "isVerified": false,
+      "isPrivate": false,
+      "stats": {
+        "followerCount": 11,
+        "followingCount": 67,
+        "heartCount": 0,
+        "videoCount": 0,
+        "diggCount": 0,
+        "friendCount": 11
+      },
+      "uniqueIdModifyTime": 0,
+      "nickNameModifyTime": 1789585172,
+      "userStoryStatus": 0,
+      "playlists": [],
+      "activeStories": [],
+      "lastCheckedAt": "2027-01-01T07:44:48.322Z",
+      "lastChangeAt": "2027-01-01T07:44:48.322Z",
+      "lastChangeScreenshot": "screenshots/@cecil2507/profile/2027-01-01_07-44-48_change.png"
+    }
+  },
+  {
+    "id": "evt_1798789494136_9qb2s",
+    "timestamp": "2027-01-01T07:44:53.484Z",
+    "username": "yukohanz",
+    "eventType": "PROFILE_CHANGED",
+    "summary": "1 perubahan terdeteksi (Total Suka (Likes))",
+    "changes": [
+      {
+        "field": "heartCount",
+        "label": "Total Suka (Likes)",
+        "oldValue": 1876,
+        "newValue": 1880,
+        "diff": 4,
+        "isSignificant": false
+      }
+    ],
+    "screenshot": "screenshots/@yukohanz/profile/2027-01-01_07-44-53_change.png",
+    "snapshot": {
+      "userId": "7086484683966153755",
+      "secUid": "MS4wLjABAAAA8hojck-F9cvk28bu7V4DH4vVhNJwsRKvjRrEbgroyTafYc1zzyuZsLyTDS8zfgFv",
+      "username": "yukohanz",
+      "nickname": "TRADERxOJOL",
+      "bio": "@americano\nMERINTIS DARI OJOL DAN TRADING",
+      "bioLink": "",
+      "avatarUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/81e60a1c2bf3e31527d8bf49fb770bf0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=2957c867&x-expires=1798959600&x-signature=1OaV%2FmMdAzGtcF1leMSVma1%2BEME%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "isVerified": false,
+      "isPrivate": false,
+      "stats": {
+        "followerCount": 1263,
+        "followingCount": 5,
+        "heartCount": 1880,
+        "videoCount": 21,
+        "diggCount": 8697,
+        "friendCount": 3
+      },
+      "uniqueIdModifyTime": 0,
+      "nickNameModifyTime": 1798690155,
+      "userStoryStatus": 0,
+      "playlists": [
+        "OPINI DAN SARAN0 postingan",
+        "METODE BANG RANS0 postingan",
+        "PORTOFOLIO BANG RANS0 postingan"
+      ],
+      "activeStories": [],
+      "recentVideos": [
+        {
+          "id": "7720665244409793813",
+          "desc": "makasih bang @Bang RAN sudah mengajarkan metode nya 🔥🤟#ojoltiktok #perintismuda #trader #xauusd ",
+          "createTime": 1797609612,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 6,
+            "playCount": 184,
+            "shareCount": 1
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7720665244409793813"
+        },
+        {
+          "id": "7719699548255325461",
+          "desc": "gini juga boleh kan yah #trader #ojoltiktok ",
+          "createTime": 1797382634,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 2,
+            "diggCount": 6,
+            "playCount": 219,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7719699548255325461"
+        },
+        {
+          "id": "7717866060300733717",
+          "desc": "Still struggling in the forex trading industry and working as a ride-hailing driver. I hope these efforts won’t be in vain. With my parents’ prayers, I believe everything will be achieved. 🔥 masih berjuang di industri trading forex dan ngojol semoga perjuangan ini tidak sia sia, berkat doa orang tua yakin semua akan tercapai 🔥 #metodebrg #trader #perintismuda  metode by: @xbangran ",
+          "createTime": 1796965259,
+          "stats": {
+            "collectCount": 1,
+            "commentCount": 0,
+            "diggCount": 11,
+            "playCount": 163,
+            "shareCount": 1
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7717866060300733717"
+        },
+        {
+          "id": "7717071955064605973",
+          "desc": "love you duniaku, cantik nya aku, tayang nya aku @lily ",
+          "createTime": 1796792455,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 4,
+            "playCount": 193,
+            "shareCount": 1
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7717071955064605973"
+        },
+        {
+          "id": "7714707323914095878",
+          "desc": "trust to your proces #trader #ojol #xauusd ",
+          "createTime": 1796220278,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 9,
+            "playCount": 157,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7714707323914095878"
+        },
+        {
+          "id": "7705215897178230037",
+          "desc": "hidup semaunya ajah #xauusd #trader #ojol #grab #perintisbukanpewaris ",
+          "createTime": 1794027616,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 7,
+            "playCount": 241,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7705215897178230037"
+        },
+        {
+          "id": "7694523667375574273",
+          "desc": "mentahan wallpaper ",
+          "createTime": 1791520905,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 5,
+            "playCount": 252,
+            "shareCount": 1
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7694523667375574273"
+        },
+        {
+          "id": "7693898505814953237",
+          "desc": "fight until the very end, because you are a man 🔥#trader #xauusd #quets ",
+          "createTime": 1791388833,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 8,
+            "playCount": 279,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7693898505814953237"
+        },
+        {
+          "id": "7691743087252606214",
+          "desc": "win nfp alhamdulillah #xauusd #tradingforex #nfp #fyp ",
+          "createTime": 1790895614,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 7,
+            "playCount": 340,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7691743087252606214"
+        },
+        {
+          "id": "7691014675504352564",
+          "desc": "DI TUNGGU GA KENA, BAGIAN KENA SL BARU JUNAM #xauusd #tradingforex #fyp ",
+          "createTime": 1790722844,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 2,
+            "diggCount": 14,
+            "playCount": 414,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7691014675504352564"
+        }
+      ],
+      "lastCheckedAt": "2027-01-01T07:44:53.484Z",
+      "lastChangeAt": "2027-01-01T07:44:53.484Z",
+      "lastChangeScreenshot": "screenshots/@yukohanz/profile/2027-01-01_07-44-53_change.png"
+    }
+  },
+  {
+    "id": "evt_1798789512614_l6fsr",
+    "timestamp": "2027-01-01T07:45:11.964Z",
+    "username": "saaaaa_180",
+    "eventType": "PROFILE_CHANGED",
+    "summary": "1 perubahan terdeteksi (Total Suka (Likes))",
+    "changes": [
+      {
+        "field": "heartCount",
+        "label": "Total Suka (Likes)",
+        "oldValue": 6542,
+        "newValue": 6544,
+        "diff": 2,
+        "isSignificant": false
+      }
+    ],
+    "screenshot": "screenshots/@saaaaa_180/profile/2027-01-01_07-45-11_change.png",
+    "snapshot": {
+      "userId": "7267522133126169605",
+      "secUid": "MS4wLjABAAAAAVHSh24Exf93ReraD60M-soSZ-QsDPuq1hAm9u4qXWxUab69ylZRfnLqb-rmvLeF",
+      "username": "saaaaa_180",
+      "nickname": "lily",
+      "bio": "",
+      "bioLink": "",
+      "avatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a7f9abec3fb2c94c1f9a70852ad9dc7~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e653ec20&x-expires=1798959600&x-signature=igA0Lu8%2FTPx9xGu0KgNYjnb6GhU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "isVerified": false,
+      "isPrivate": false,
+      "stats": {
+        "followerCount": 526,
+        "followingCount": 36,
+        "heartCount": 6544,
+        "videoCount": 14,
+        "diggCount": 0,
+        "friendCount": 35
+      },
+      "uniqueIdModifyTime": 0,
+      "nickNameModifyTime": 1789675824,
+      "userStoryStatus": 0,
+      "playlists": [
+        "METODE BANG RANS0 postingan",
+        "PORTOFOLIO BANG RANS0 postingan"
+      ],
+      "activeStories": [],
+      "lastCheckedAt": "2027-01-01T07:45:11.964Z",
+      "lastChangeAt": "2027-01-01T07:45:11.964Z",
+      "lastChangeScreenshot": "screenshots/@saaaaa_180/profile/2027-01-01_07-45-11_change.png"
+    }
   }
 ]

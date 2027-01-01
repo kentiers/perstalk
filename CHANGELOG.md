@@ -1,21 +1,46 @@
 # Log Riwayat Perubahan
 
-Terakhir diperiksa: **31/12/26, 07.31**
+Terakhir diperiksa: **01/01/27, 07.45**
 
 ## Ringkasan Akun (6 Target)
 
 | Akun | Nama | Bio | Video | Pengikut | Mengikuti | Suka | Story | Tanggal Dicek |
 |---|---|---|---|---|---|---|---|---|
-| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 0 | 0 | 0 | 0 | 31/12/2026 |
-| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | TRADERxOJOL | "@americano MERINTIS DARI OJOL DA" | 21 | 1263 | 5 | 1876 | 0 | 31/12/2026 |
-| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 76 | 4 | 2229 | 0 | 31/12/2026 |
-| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | - | "-" | 0 | 0 | 0 | 0 | 0 | 31/12/2026 |
-| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 31/12/2026 |
-| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 14 | 526 | 36 | 6542 | 2 | 31/12/2026 |
+| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 67 | 0 | 0 | 1/1/2027 |
+| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | TRADERxOJOL | "@americano MERINTIS DARI OJOL DA" | 21 | 1263 | 5 | 1880 | 0 | 1/1/2027 |
+| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 76 | 4 | 2229 | 0 | 1/1/2027 |
+| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | - | "-" | 0 | 0 | 0 | 0 | 0 | 1/1/2027 |
+| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 1/1/2027 |
+| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 14 | 526 | 36 | 6544 | 0 | 1/1/2027 |
 
 ---
 
 ## Riwayat Kejadian
+
+### 01/01/27, 07.45 - @saaaaa_180 (PROFILE_CHANGED)
+
+- Total Suka (Likes): "6542" &rarr; "6544" (+2)
+
+Berkas: [`screenshots/@saaaaa_180/profile/2027-01-01_07-45-11_change.png`](screenshots/@saaaaa_180/profile/2027-01-01_07-45-11_change.png)
+
+---
+
+### 01/01/27, 07.44 - @yukohanz (PROFILE_CHANGED)
+
+- Total Suka (Likes): "1876" &rarr; "1880" (+4)
+
+Berkas: [`screenshots/@yukohanz/profile/2027-01-01_07-44-53_change.png`](screenshots/@yukohanz/profile/2027-01-01_07-44-53_change.png)
+
+---
+
+### 01/01/27, 07.44 - @cecil2507 (PROFILE_CHANGED)
+
+- Jumlah Pengikut (Followers): "0" &rarr; "11" (+11)
+- Jumlah Mengikuti (Following): "0" &rarr; "67" (+67)
+
+Berkas: [`screenshots/@cecil2507/profile/2027-01-01_07-44-48_change.png`](screenshots/@cecil2507/profile/2027-01-01_07-44-48_change.png)
+
+---
 
 ### 31/12/26, 07.31 - @saaaaa_180 (PROFILE_CHANGED)
 
