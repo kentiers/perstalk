@@ -12034,5 +12034,186 @@
       "lastChangeAt": "2027-01-01T07:45:11.964Z",
       "lastChangeScreenshot": "screenshots/@saaaaa_180/profile/2027-01-01_07-45-11_change.png"
     }
+  },
+  {
+    "id": "evt_1798874376854_74uhc",
+    "timestamp": "2027-01-02T07:19:36.217Z",
+    "username": "yukohanz",
+    "eventType": "PROFILE_CHANGED",
+    "summary": "1 perubahan terdeteksi (Total Suka (Likes))",
+    "changes": [
+      {
+        "field": "heartCount",
+        "label": "Total Suka (Likes)",
+        "oldValue": 1880,
+        "newValue": 1885,
+        "diff": 5,
+        "isSignificant": false
+      }
+    ],
+    "screenshot": "screenshots/@yukohanz/profile/2027-01-02_07-19-36_change.png",
+    "snapshot": {
+      "userId": "7086484683966153755",
+      "secUid": "MS4wLjABAAAA8hojck-F9cvk28bu7V4DH4vVhNJwsRKvjRrEbgroyTafYc1zzyuZsLyTDS8zfgFv",
+      "username": "yukohanz",
+      "nickname": "TRADERxOJOL",
+      "bio": "@americano\nMERINTIS DARI OJOL DAN TRADING",
+      "bioLink": "",
+      "avatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/81e60a1c2bf3e31527d8bf49fb770bf0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=1187c95f&x-expires=1799046000&x-signature=nm46cJ2VAh4OvnMX4RxQ%2B0lsPUs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "isVerified": false,
+      "isPrivate": false,
+      "stats": {
+        "followerCount": 1263,
+        "followingCount": 5,
+        "heartCount": 1885,
+        "videoCount": 21,
+        "diggCount": 8697,
+        "friendCount": 3
+      },
+      "uniqueIdModifyTime": 0,
+      "nickNameModifyTime": 1798690155,
+      "userStoryStatus": 0,
+      "playlists": [
+        "OPINI DAN SARAN0 postingan",
+        "METODE BANG RANS0 postingan",
+        "PORTOFOLIO BANG RANS0 postingan"
+      ],
+      "activeStories": [],
+      "recentVideos": [
+        {
+          "id": "7720665244409793813",
+          "desc": "makasih bang @Bang RAN sudah mengajarkan metode nya 🔥🤟#ojoltiktok #perintismuda #trader #xauusd ",
+          "createTime": 1797609612,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 6,
+            "playCount": 184,
+            "shareCount": 1
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7720665244409793813"
+        },
+        {
+          "id": "7719699548255325461",
+          "desc": "gini juga boleh kan yah #trader #ojoltiktok ",
+          "createTime": 1797382634,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 2,
+            "diggCount": 6,
+            "playCount": 219,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7719699548255325461"
+        },
+        {
+          "id": "7717866060300733717",
+          "desc": "Still struggling in the forex trading industry and working as a ride-hailing driver. I hope these efforts won’t be in vain. With my parents’ prayers, I believe everything will be achieved. 🔥 masih berjuang di industri trading forex dan ngojol semoga perjuangan ini tidak sia sia, berkat doa orang tua yakin semua akan tercapai 🔥 #metodebrg #trader #perintismuda  metode by: @xbangran ",
+          "createTime": 1796965259,
+          "stats": {
+            "collectCount": 1,
+            "commentCount": 0,
+            "diggCount": 11,
+            "playCount": 163,
+            "shareCount": 1
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7717866060300733717"
+        },
+        {
+          "id": "7717071955064605973",
+          "desc": "love you duniaku, cantik nya aku, tayang nya aku @lily ",
+          "createTime": 1796792455,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 4,
+            "playCount": 193,
+            "shareCount": 1
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7717071955064605973"
+        },
+        {
+          "id": "7714707323914095878",
+          "desc": "trust to your proces #trader #ojol #xauusd ",
+          "createTime": 1796220278,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 9,
+            "playCount": 157,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7714707323914095878"
+        },
+        {
+          "id": "7705215897178230037",
+          "desc": "hidup semaunya ajah #xauusd #trader #ojol #grab #perintisbukanpewaris ",
+          "createTime": 1794027616,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 7,
+            "playCount": 241,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7705215897178230037"
+        },
+        {
+          "id": "7694523667375574273",
+          "desc": "mentahan wallpaper ",
+          "createTime": 1791520905,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 5,
+            "playCount": 252,
+            "shareCount": 1
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7694523667375574273"
+        },
+        {
+          "id": "7693898505814953237",
+          "desc": "fight until the very end, because you are a man 🔥#trader #xauusd #quets ",
+          "createTime": 1791388833,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 8,
+            "playCount": 279,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7693898505814953237"
+        },
+        {
+          "id": "7691743087252606214",
+          "desc": "win nfp alhamdulillah #xauusd #tradingforex #nfp #fyp ",
+          "createTime": 1790895614,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 0,
+            "diggCount": 7,
+            "playCount": 340,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7691743087252606214"
+        },
+        {
+          "id": "7691014675504352564",
+          "desc": "DI TUNGGU GA KENA, BAGIAN KENA SL BARU JUNAM #xauusd #tradingforex #fyp ",
+          "createTime": 1790722844,
+          "stats": {
+            "collectCount": 0,
+            "commentCount": 2,
+            "diggCount": 14,
+            "playCount": 414,
+            "shareCount": 0
+          },
+          "url": "https://www.tiktok.com/@yukohanz/video/7691014675504352564"
+        }
+      ],
+      "lastCheckedAt": "2027-01-02T07:19:36.217Z",
+      "lastChangeAt": "2027-01-02T07:19:36.217Z",
+      "lastChangeScreenshot": "screenshots/@yukohanz/profile/2027-01-02_07-19-36_change.png"
+    }
   }
 ]

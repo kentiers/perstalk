@@ -1,21 +1,29 @@
 # Log Riwayat Perubahan
 
-Terakhir diperiksa: **01/01/27, 07.45**
+Terakhir diperiksa: **02/01/27, 07.19**
 
 ## Ringkasan Akun (6 Target)
 
 | Akun | Nama | Bio | Video | Pengikut | Mengikuti | Suka | Story | Tanggal Dicek |
 |---|---|---|---|---|---|---|---|---|
-| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 67 | 0 | 0 | 1/1/2027 |
-| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | TRADERxOJOL | "@americano MERINTIS DARI OJOL DA" | 21 | 1263 | 5 | 1880 | 0 | 1/1/2027 |
-| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 76 | 4 | 2229 | 0 | 1/1/2027 |
-| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | - | "-" | 0 | 0 | 0 | 0 | 0 | 1/1/2027 |
-| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 1/1/2027 |
-| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 14 | 526 | 36 | 6544 | 0 | 1/1/2027 |
+| **[@cecil2507](https://www.tiktok.com/@cecil2507)** | caca | "-" | 0 | 11 | 67 | 0 | 0 | 2/1/2027 |
+| **[@yukohanz](https://www.tiktok.com/@yukohanz)** | TRADERxOJOL | "@americano MERINTIS DARI OJOL DA" | 21 | 1263 | 5 | 1885 | 0 | 2/1/2027 |
+| **[@yucallhanz_](https://www.tiktok.com/@yucallhanz_)** | hanssOfficial | "📊 𝐍𝐎 𝐑𝐈𝐒𝐊 𝐍𝐎 𝐑𝐈𝐂𝐇, " | 52 | 76 | 4 | 2229 | 0 | 2/1/2027 |
+| **[@cecilelek2507](https://www.tiktok.com/@cecilelek2507)** | - | "-" | 0 | 0 | 0 | 0 | 0 | 2/1/2027 |
+| **[@cecil250725](https://www.tiktok.com/@cecil250725)** | pepek | "-" | 0 | 0 | 1 | 0 | 0 | 2/1/2027 |
+| **[@saaaaa_180](https://www.tiktok.com/@saaaaa_180)** | lily | "-" | 14 | 526 | 36 | 6544 | 0 | 2/1/2027 |
 
 ---
 
 ## Riwayat Kejadian
+
+### 02/01/27, 07.19 - @yukohanz (PROFILE_CHANGED)
+
+- Total Suka (Likes): "1880" &rarr; "1885" (+5)
+
+Berkas: [`screenshots/@yukohanz/profile/2027-01-02_07-19-36_change.png`](screenshots/@yukohanz/profile/2027-01-02_07-19-36_change.png)
+
+---
 
 ### 01/01/27, 07.45 - @saaaaa_180 (PROFILE_CHANGED)
 
